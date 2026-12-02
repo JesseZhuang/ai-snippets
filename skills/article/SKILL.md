@@ -1,6 +1,14 @@
 ---
 name: article
 description: Write Astro blog posts
+metadata:
+  version: "1.0.0"
+  display_name: Article
+  authors:
+    - zzhuang
+  tags:
+    - blog
+    - astro
 ---
 
 This [blog post](../../../astro-leet/src/data/blog/design-how-tidb-tso-works.md) is a good exmaple of database learning article I would like to write.

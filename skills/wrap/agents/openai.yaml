@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wrap"
+  short_description: "Scan pending files over 1MB, commit, and push any repo"
+  default_prompt: "Use $wrap to finish—check large pending files, then commit and push."
